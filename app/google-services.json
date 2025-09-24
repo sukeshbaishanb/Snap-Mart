@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "346238210667",
+    "project_id": "snap-mart-d31e3",
+    "storage_bucket": "snap-mart-d31e3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:346238210667:android:244eff04d04e97904e572e",
+        "android_client_info": {
+          "package_name": "com.example.snapmart"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDfk0XNmpGefcSfTgJlqexmgHd1h2FFWOA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
